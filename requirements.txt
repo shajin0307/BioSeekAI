@@ -1,0 +1,8 @@
+flask
+flask-cors
+groq
+PyMuPDF
+python-dotenv
+sentence-transformers
+torch
+requests
