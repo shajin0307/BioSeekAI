@@ -1,3 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 .env
-key.env
-*.env
+.DS_Store
+.idea/
+.vscode/
+*.pt
+*.h5
+*.pkl
+node_modules/
